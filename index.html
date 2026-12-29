@@ -10,7 +10,7 @@ other head content must come *after* these tags -->
   <title>Welcome to nip.io / sslip.io</title>
   <meta name="description" content="nip.io / sslip.io">
   <meta name="author" content="Brian Cunnie"><!-- cute Green Lock icon -->
-  <link rel="shortcut icon" type="image/x-icon" href="https://sslip.io/img/favicon.ico"><!-- Latest
+  <link rel="shortcut icon" type="image/x-icon" href="https://nip.io/img/favicon.ico"><!-- Latest
 compiled and minified CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
     integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
@@ -23,8 +23,8 @@ compiled and minified CSS -->
     </div>
     <div style="padding-top: 10px;">
       <h3 id="sslip.io">nip.io & sslip.io</h3>
-      <p>Operational Status: <a href="https://github.com/cunnie/sslip.io/actions/workflows/nameservers.yml"><img
-            src="https://github.com/cunnie/sslip.io/actions/workflows/nameservers.yml/badge.svg"
+      <p>Operational Status: <a href="https://github.com/nip-io/sslip.io/actions/workflows/nameservers.yml"><img
+            src="https://github.com/nip-io/sslip.io/actions/workflows/nameservers.yml/badge.svg"
             alt="GitHub Actions"></a>
         <img
           src="https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/cunnie/67dc2a78c9ac6032db05027727c63ea1/raw/qps.json"
@@ -115,7 +115,7 @@ compiled and minified CSS -->
         accomplish this, set the following three DNS servers as NS records for the subdomain “nip.example.com”</p>
       <div class="alert alert-info" role="alert" style="margin-top: 20px; margin-bottom: 10px; text-align: center;">
         2026-06-06 Attention white label users: <strong>Update your nameservers</strong> lest you receive <a
-          href="https://github.com/cunnie/sslip.io/issues/111">SERVFAIL</a> responses. The hostnames and IP addresses of
+          href="https://github.com/nip-io/sslip.io/issues/111">SERVFAIL</a> responses. The hostnames and IP addresses of
         two the nameservers have changed. See <a href="#branding">below</a>
       </div>
       <table class="table">
@@ -150,12 +150,12 @@ compiled and minified CSS -->
       <pre><code>169.254.169.254</code></pre>
       <h3 id="server">But I Want My Own DNS Server!</h3>
       <p>If you want to run your own DNS server, it's simple: you can compile from <a
-          href="https://github.com/cunnie/sslip.io">source</a> or you can use one of our <a
-          href="https://github.com/cunnie/sslip.io/releases">pre-built binaries</a>. In the following example, we
+          href="https://github.com/nip-io/sslip.io">source</a> or you can use one of our <a
+          href="https://github.com/nip-io/sslip.io/releases">pre-built binaries</a>. In the following example, we
         install & run our server within a docker container:</p>
       <pre>
 docker run -it --rm fedora
-curl -L https://github.com/cunnie/sslip.io/releases/download/6.2.1/sslip.io-dns-server-linux-amd64 -o dns-server
+curl -L https://github.com/nip-io/sslip.io/releases/download/6.2.1/sslip.io-dns-server-linux-amd64 -o dns-server
 chmod +x dns-server
 ./dns-server 2&gt; dns-server.log &
 dnf install -y bind-utils
