@@ -66,8 +66,8 @@ dig @ns.nip.io txt ip.nip.io +short -6 # forces IPv6 lookup; sample reply "2607:
       nip.io software by querying the TXT record of <code>version.status.nip.io</code>:
       <pre>
 dig @ns-ovh.nip.io version.status.nip.io txt +short
-  "6.2.1"
-  "2025/08/30-19:52:37-0700"
+  "6.2.2"
+  "2026/08/30-19:52:37-0700"
   "afb37dd"
 </pre>
       <p>The first number, ("4.1.0"), is the version of the nip.io DNS software, and is most relevant. The other two
@@ -79,7 +79,7 @@ dig @ns-ovh.nip.io version.status.nip.io txt +short
       <pre>
   dig @ns-ovh.nip.io metrics.status.nip.io txt +short
     "Uptime: 13940"
-    "Blocklist: 2025-11-07 08:08:50-08 3,773"
+    "Blocklist: 2026-11-07 08:08:50-08 3,773"
     "Queries: 58116774 (4169.1/s)"
     "TCP/UDP: 457/58259316"
     "Answer > 0: 18236428 (1308.2/s)"
